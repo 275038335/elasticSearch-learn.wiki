@@ -1,4 +1,5 @@
 elasticsearch.yml:
+
 ############################
 cluster.name: my-application
 node.name: node-1
